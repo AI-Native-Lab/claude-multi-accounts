@@ -2,7 +2,7 @@
 
 # Claude Multi-Accounts
 
-**Stay signed in to all your Claude accounts and use them at the same time** in the **Claude desktop app** (including its Code tab) on one Mac. Each account opens in its own Claude window, already signed in, next to your main Claude. No logging out, no typing passwords, no signing back in.
+**Stay signed in to all your Claude accounts and use them at the same time** in the **Claude desktop app** (including its Code tab) on one Mac or Windows PC. Each account opens in its own Claude window, already signed in, next to your main Claude. No logging out, no typing passwords, no signing back in.
 
 <p align="center"><img src="docs/screenshots/side-by-side.png" width="860" alt="Two Claude windows signed in to two accounts at once"></p>
 <p align="center"><sub>Illustration with synthetic data.</sub></p>
